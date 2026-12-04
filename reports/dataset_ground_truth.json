@@ -1,0 +1,18 @@
+{
+    "dataset_name": "evaluation_dataset",
+    "random_seed": 42,
+    "total_records": 10000,
+    "record_distribution": {
+        "unique_valid_records": 8300,
+        "exact_duplicates": 100,
+        "conflicting_duplicates": 100,
+        "schema_invalid_records": 1000,
+        "malformed_json_records": 500
+    },
+    "schema_invalid_distribution": {
+        "missing_required_field": 250,
+        "wrong_data_type": 250,
+        "invalid_evaluator_label": 250,
+        "empty_required_field": 250
+    }
+}

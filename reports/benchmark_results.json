@@ -1,0 +1,111 @@
+{
+    "dataset": "datasets\\raw\\evaluation_dataset.jsonl",
+    "total_records_per_run": 10000,
+    "runs_per_batch_size": 3,
+    "raw_results": [
+        {
+            "batch_size": 250,
+            "execution_time_seconds": 3.83,
+            "throughput_records_per_second": 2611.24,
+            "peak_memory_mb": 57.71,
+            "persistence_time_seconds": 3.5175,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 250,
+            "execution_time_seconds": 3.5,
+            "throughput_records_per_second": 2859.9,
+            "peak_memory_mb": 58.21,
+            "persistence_time_seconds": 3.1828,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 250,
+            "execution_time_seconds": 3.3,
+            "throughput_records_per_second": 3034.12,
+            "peak_memory_mb": 58.21,
+            "persistence_time_seconds": 3.0003,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 500,
+            "execution_time_seconds": 3.4,
+            "throughput_records_per_second": 2940.34,
+            "peak_memory_mb": 59.39,
+            "persistence_time_seconds": 3.1926,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 500,
+            "execution_time_seconds": 3.36,
+            "throughput_records_per_second": 2975.42,
+            "peak_memory_mb": 59.65,
+            "persistence_time_seconds": 3.1554,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 500,
+            "execution_time_seconds": 3.31,
+            "throughput_records_per_second": 3017.4,
+            "peak_memory_mb": 59.65,
+            "persistence_time_seconds": 3.1005,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 1000,
+            "execution_time_seconds": 3.28,
+            "throughput_records_per_second": 3044.94,
+            "peak_memory_mb": 61.12,
+            "persistence_time_seconds": 3.1312,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 1000,
+            "execution_time_seconds": 3.58,
+            "throughput_records_per_second": 2793.61,
+            "peak_memory_mb": 61.57,
+            "persistence_time_seconds": 3.4245,
+            "total_records": 10000,
+            "status": "completed"
+        },
+        {
+            "batch_size": 1000,
+            "execution_time_seconds": 3.61,
+            "throughput_records_per_second": 2768.51,
+            "peak_memory_mb": 61.36,
+            "persistence_time_seconds": 3.4656,
+            "total_records": 10000,
+            "status": "completed"
+        }
+    ],
+    "summary": [
+        {
+            "batch_size": 250,
+            "average_execution_time_seconds": 3.54,
+            "average_throughput_records_per_second": 2835.09,
+            "average_peak_memory_mb": 58.04,
+            "average_persistence_time_seconds": 3.2335
+        },
+        {
+            "batch_size": 500,
+            "average_execution_time_seconds": 3.36,
+            "average_throughput_records_per_second": 2977.72,
+            "average_peak_memory_mb": 59.56,
+            "average_persistence_time_seconds": 3.1495
+        },
+        {
+            "batch_size": 1000,
+            "average_execution_time_seconds": 3.49,
+            "average_throughput_records_per_second": 2869.02,
+            "average_peak_memory_mb": 61.35,
+            "average_persistence_time_seconds": 3.3404
+        }
+    ]
+}
