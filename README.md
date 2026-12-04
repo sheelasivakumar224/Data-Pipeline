@@ -6,7 +6,7 @@ A Python-based pipeline for processing LLM evaluation datasets reliably.
 
 LLM evaluation datasets can contain invalid records, duplicates, and thousands of samples that need to be processed and stored.
 
-I built EvalPipe to handle this process without losing completed work when something goes wrong.
+I built this system to handle this process without losing completed work when something goes wrong.
 
 ## What it does
 
